@@ -5,7 +5,7 @@ class scholarship:
         self.attendance = attendance
         self.interview = interview
     def check(self):
-        if self.score >= 70and self.documents and self.attendance >= 75 and self.interview:
+        if self.score >= 70 and self.documents and self.attendance >= 75 and self.interview:
             return "eligible"
         return "not eligible"
 tests = [
@@ -14,14 +14,14 @@ tests = [
     (80,True,80,False),
     (70,True,80,True)
 ]
-ecpected = ["eligible","not eligible","not eligible","eligible"]
+expected = ["eligible","not eligible","not eligible","eligible"]
 for i, data in enumerate (tests):
     s = scholarship(*data)
     actual = s.check()
-print("\nTest case:",i + 1)
-print("input:",data)
-print("Expected:",ecpected[i])
-print("actual:",actual)
-print("reason:",actual)
+    print("\nTest case:",i + 1)
+    print("input:",data)
+    print("Expected:",expected[i])
+    print("actual:",actual)
+    print("reason:",actual)
 
 
